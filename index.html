@@ -861,12 +861,12 @@ function cleanMP3(a){
 const $=id=>document.getElementById(id);let selected=[],url=null,busy=false;
 const MAX=250*1024*1024,EXP=500*1024*1024;
 function line(parent,label,cls=''){const li=document.createElement('li');li.textContent=label;li.className=cls;parent.append(li)}
-function invalidate(){if(url)URL.revokeObjectURL(url);url=null;$('download').hidden=true;$('results').replaceChildren()}
+function invalidate(){if(url)URL.revokeObjectURL(url);url=null;$('download').hidden=true;$('download').removeAttribute('href');$('results').replaceChildren();$('resultshead').hidden=true;$('statusbox').hidden=true;$('status').className=''}
 function size(n){return n<1024*1024?(n/1024).toFixed(1)+' KB':(n/1024/1024).toFixed(2)+' MB'}
 function renderQueue(){
  $('reset').disabled=busy||!selected.length;
  $('queue').replaceChildren();$('count').textContent=selected.length+' file'+(selected.length===1?'':'s')+' · '+size(selected.reduce((n,f)=>n+f.size,0));$('empty').hidden=!!selected.length;
- selected.forEach((f,i)=>{const li=document.createElement('li');const icon=document.createElement('span');icon.className='fileicon';icon.textContent=/\.zip$/i.test(f.name)?'ZIP':'MP3';const info=document.createElement('div');info.className='fileinfo';const name=document.createElement('span');name.className='filename';name.textContent=f.name;name.title=f.name;const detail=document.createElement('span');detail.className='filesize';detail.textContent=size(f.size)+(/\.zip$/i.test(f.name)?' · Archive':' · Audio');info.append(name,detail);const remove=document.createElement('button');remove.className='btn btn-ghost remove';remove.textContent='×';remove.setAttribute('aria-label','Remove '+f.name);remove.disabled=busy;remove.onclick=()=>{if(busy)return;selected.splice(i,1);invalidate();renderQueue();$('clean').disabled=!selected.length;$('status').textContent=selected.length?'Ready when you are.':'Add files to get started.';document.body.dataset.state='ready'};li.append(icon,info,remove);$('queue').append(li)});
+ selected.forEach((f,i)=>{const li=document.createElement('li');const icon=document.createElement('span');icon.className='fileicon';icon.textContent=/\.zip$/i.test(f.name)?'ZIP':'MP3';const info=document.createElement('div');info.className='fileinfo';const name=document.createElement('span');name.className='filename';name.textContent=f.name;name.title=f.name;const detail=document.createElement('span');detail.className='filesize';detail.textContent=size(f.size)+(/\.zip$/i.test(f.name)?' · Archive':' · Audio');info.append(name,detail);const remove=document.createElement('button');remove.className='btn btn-ghost remove';remove.textContent='×';remove.setAttribute('aria-label','Remove '+f.name);remove.disabled=busy;remove.onclick=()=>{if(busy)return;selected.splice(i,1);invalidate();renderQueue();$('clean').disabled=!selected.length;$('status').textContent=selected.length?'Ready when you are.':'Add files to get started.';document.body.dataset.state='ready';const next=$('queue').querySelectorAll('.remove');(next[Math.min(i,next.length-1)]||$('files')).focus()};li.append(icon,info,remove);$('queue').append(li)});
 }
 function add(files){if(busy||!files.length)return;invalidate();document.body.dataset.state='ready';$('status').className='';$('statusbox').hidden=true;$('progress').hidden=true;let rejected=[];let duplicates=0;
  for(const f of files){if(!/\.(mp3|zip)$/i.test(f.name)){rejected.push(f.name);continue}if(selected.some(x=>x.name===f.name&&x.size===f.size&&x.lastModified===f.lastModified)){duplicates++;continue}selected.push(f)}renderQueue();$('clean').disabled=!selected.length;$('status').textContent=rejected.length?'Unsupported files skipped: '+rejected.join(', '):duplicates?duplicates+' already selected file(s) skipped.':selected.length+' file(s) ready to clean.';if(rejected.length)$('status').className='error';$('files').value=''}
@@ -932,13 +932,13 @@ $('clean').onclick=async()=>{
  catch(e){bad++;line($('results'),'Excluded: '+j.name+' — '+e.message,'error')}
  $('progress').value=(i+1)/jobs.length;
  }
- if(!good)throw Error('No files could be cleaned. See results above.');
+ if(!good)throw Error('No files could be cleaned. See the reason for each file below.');
  $('status').textContent='Building ZIP…';await tick();const zip=fflate.zipSync(output,{level:0});
  // Round-trip the archive to verify every output path and byte count.
  const verify=fflate.unzipSync(zip);for(const [name,[bytes]] of Object.entries(output)){if(!verify[name]||verify[name].length!==bytes.length||verify[name].some((b,i)=>b!==bytes[i]))throw Error('ZIP verification failed')}
  url=URL.createObjectURL(new Blob([zip],{type:'application/zip'}));$('download').href=url;
  $('download').download=selected.length===1&&/\.zip$/i.test(selected[0].name)?selected[0].name.replace(/\.zip$/i,'')+'_cleaned.zip':'cleaned_mp3s.zip';$('download').hidden=false;document.body.dataset.state='done';$('progress').hidden=true;$('resultshead').hidden=false;$('status').textContent=good+' cleaned · '+bad+' excluded. Review results, then download your ZIP.';
  }catch(e){document.body.dataset.state='error';$('progress').hidden=true;$('resultshead').hidden=!$('results').children.length;$('status').textContent=e.message;$('status').className='error'}
- finally{busy=false;$('clean').textContent='Clean & build ZIP →';renderQueue();$('clean').disabled=!selected.length;$('reset').disabled=false;$('files').disabled=false}
+ finally{busy=false;$('clean').textContent='Clean & build ZIP →';renderQueue();$('clean').disabled=!selected.length;$('reset').disabled=false;$('files').disabled=false;if(document.body.dataset.state==='done')$('download').focus()}
 };
 </script></html>
