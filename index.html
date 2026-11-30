@@ -1,7 +1,752 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f5ee"><title>BareMP3 — MP3 Metadata Cleaner</title><link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAQK0lEQVR4AQEgEN/vAAAAAAAAAAAAAAAAABdsUyAXbFOPF2xTzxdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xTzxdsU48XbFMgAAAAAAAAAAAAAAAAAAAAAAAAAAAAF2xTYBdsU+8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPvF2xTYAAAAAAAAAAAAAAAAAAXbFNgF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU2AAAAAAABdsUyAXbFPvF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU+8XbFMgABdsU48XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFOPABdsU88XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/JnVd/+Ls5f/i7OX/JnVd/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPPABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8mdV3/4uzl/+Ls5f8mdV3/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/yZ1Xf/i7OX/4uzl/yZ1Xf8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/yZ1Xf/i7OX/4uzl/yZ1Xf9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8mdV3/4uzl/+Ls5f8mdV3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8mdV3/4uzl/+Ls5f8mdV3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/yZ1Xf/i7OX/4uzl/yZ1Xf9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/yZ1Xf/i7OX/4uzl/yZ1Xf8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8mdV3/4uzl/+Ls5f8mdV3/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU88XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/JnVd/+Ls5f/i7OX/JnVd/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPPABdsU48XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFOPABdsUyAXbFPvF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU+8XbFMgAAAAAAAXbFNgF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU2AAAAAAAAAAAAAAAAAAF2xTYBdsU+8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPvF2xTYAAAAAAAAAAAAAAAAAAAAAAAAAAAABdsUyAXbFOPF2xTzxdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xTzxdsU48XbFMgAAAAAAAAAAAAAAAAhAtpXddG2sMAAAAASUVORK5CYII="><style>
-:root{--ink:#203834;--muted:#687773;--green:#176c53;--line:#dfe5df;--paper:#fffefa;--wash:#f3f5ee}*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,a{font:inherit}button,a,label{-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,summary:focus-visible,label:focus-within{outline:3px solid #b18a3d;outline-offset:4px}[hidden]{display:none!important}.shell{max-width:1160px;margin:auto;padding:0 32px}header{display:flex;align-items:center;justify-content:space-between;padding:26px 0;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;font-size:19px;font-weight:750;letter-spacing:-.5px}.brandmark{display:block;width:35px;height:35px;flex:0 0 35px;object-fit:contain}.pill{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:12px;font-weight:650;background:#e7eee2;border:1px solid #d3dfce;border-radius:30px;padding:6px 12px}.dot{width:6px;height:6px;border-radius:50%;background:currentColor}.intro{padding:45px 0 28px;display:flex;justify-content:space-between;align-items:end;gap:24px}.eyebrow{font-size:11px;font-weight:750;letter-spacing:1.8px;color:var(--green);text-transform:uppercase}h1{font-size:38px;line-height:1.2;letter-spacing:-1.6px;font-weight:650;margin:10px 0 12px}p{margin:0;color:var(--muted)}.intro p{max-width:600px;font-size:16px}.steps{display:flex;align-items:center;gap:16px;padding:18px 22px;border:1px solid var(--line);background:#ffffff65;border-radius:12px;margin-bottom:24px;font-size:12px;color:var(--muted)}.step{display:flex;gap:9px;align-items:center}.step b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e6ebe3;font-size:11px;color:var(--ink)}.step.active{color:var(--green);font-weight:650}.step.active b{background:var(--green);color:white}.connector{height:1px;flex:1;background:var(--line)}.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:24px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 5px 18px #243b2d03;overflow:hidden}.cardhead{display:flex;justify-content:space-between;gap:15px;align-items:center;padding:22px 26px;border-bottom:1px solid var(--line)}h2{font-size:16px;letter-spacing:-.3px;margin:0;font-weight:650}.muted{color:var(--muted);font-size:12px}.workspace{padding:24px}.drop{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:30px 18px;border:1.5px dashed #bdcbbc;border-radius:13px;background:#f6f8f1;transition:background .15s,border-color .15s}.drop.over{background:#e6f1df;border-color:var(--green)}.uploadicon{width:48px;height:48px;display:grid;place-items:center;color:var(--green);background:white;border:1px solid #dce6d7;border-radius:14px;margin-bottom:14px;box-shadow:0 3px 8px #26392f05}.drop strong{font-size:17px;font-weight:650;letter-spacing:-.3px}.drop p{font-size:13px;margin:4px 0 16px}.choose{display:inline-flex;align-items:center;gap:9px;padding:8px 17px;border-radius:8px;background:white;border:1px solid #cbd6c8;cursor:pointer;font-size:13px;font-weight:600;box-shadow:0 2px 2px #26392f03}.choose:hover{background:#edf2e8}.visually-hidden{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.formats{display:flex;align-items:center;gap:6px;margin-top:16px;font-size:10px;color:#70816f;letter-spacing:.4px}.formats span{background:#e9eee2;border-radius:4px;padding:2px 6px;font-weight:650}.selection{display:flex;justify-content:space-between;margin:22px 0 7px;font-size:12px;font-weight:650}.selection span{color:var(--muted);font-weight:400}.empty{text-align:center;color:#839080;font-size:12px;padding:17px 0 8px}ul{list-style:none;padding:0;margin:0}#queue{max-height:265px;overflow:auto}#queue li{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid #edf0e8}.fileicon{flex:0 0 36px;height:40px;display:grid;place-items:center;border:1px solid #dce5d7;background:#f1f5ed;border-radius:7px;font-size:9px;font-weight:750;color:var(--green)}.fileinfo{min-width:0;flex:1}.filename{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;font-weight:600}.filesize{font-size:11px;color:var(--muted)}.remove{border:0;background:transparent;width:30px;height:30px;border-radius:6px;cursor:pointer;color:#6c7e71;font-size:20px}.remove:hover{background:#edf0e8;color:#a52f32}.actionbar{padding:19px 24px;background:#fafbf6;border-top:1px solid var(--line)}.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}button.primary,.download{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:11px 20px;border-radius:9px;background:var(--green);color:white;border:1px solid var(--green);font-size:13px;font-weight:650;cursor:pointer;text-decoration:none;transition:background .15s}.primary:hover,.download:hover{background:#10543f}button:disabled{opacity:.45;cursor:default}.secondary{border:0;background:transparent;color:var(--muted);font-size:12px;cursor:pointer;padding:10px}#status{font-size:12px;margin-top:12px;overflow-wrap:anywhere}.statusbox{padding:0 24px 20px;background:#fafbf6}progress{display:block;width:100%;height:5px;border:0;border-radius:6px;accent-color:var(--green);margin:12px 0}progress::-webkit-progress-bar{background:#e2e9dc;border-radius:6px}progress::-webkit-progress-value{background:var(--green);border-radius:6px}.resultshead{font-size:11px;font-weight:700;letter-spacing:1px;margin-top:20px}#results li{font-size:12px;padding:11px 0;border-bottom:1px solid #e5eade;overflow-wrap:anywhere}.ok{color:var(--green)}.error{color:#a7353e!important}.side{padding:23px}.side h2{margin-bottom:18px}.feature{display:flex;gap:12px;margin-bottom:22px}.feature:last-child{margin-bottom:0}.check{flex:0 0 21px;height:21px;background:#e8efe2;border-radius:50%;color:var(--green);display:grid;place-items:center;font-size:11px}.feature strong{display:block;font-size:12px;font-weight:650;margin-bottom:3px}.feature p{font-size:12px;line-height:1.55}.asidefoot{margin-top:18px;padding:19px 21px;border:1px solid #dedfce;border-radius:13px;background:#f0f0e3}.asidefoot strong{font-size:12px;font-weight:600}.asidefoot p{font-size:12px;margin-top:6px}.details{margin:24px 0 0;border:1px solid var(--line);background:#ffffff55;border-radius:12px;padding:18px 22px;font-size:12px}summary{cursor:pointer;font-size:13px;font-weight:600}details p{margin:12px 0;max-width:850px}footer{display:flex;justify-content:space-between;gap:20px;padding:26px 0 32px;color:#7b8679;font-size:11px}.download{background:#176c53}body[data-state="done"] #clean{display:none}body[data-state="busy"] .choose{opacity:.45;pointer-events:none}body[data-state="done"] #step3,body[data-state="busy"] #step2{color:var(--green);font-weight:650}body[data-state="done"] #step3 b,body[data-state="busy"] #step2 b{background:var(--green);color:white}body[data-state="done"] #step1,body[data-state="busy"] #step1{color:var(--muted)}body[data-state="done"] #step1 b,body[data-state="busy"] #step1 b{background:#e6ebe3;color:var(--ink)}
-@media(max-width:800px){.layout{grid-template-columns:minmax(0,1fr)}.sidebar{display:grid;grid-template-columns:1fr 1fr;gap:16px}.asidefoot{margin:0}.intro{padding-top:32px}h1{font-size:32px}.shell{padding:0 20px}}@media(max-width:500px){.sidebar{display:block}.asidefoot{margin-top:15px}.shell{padding:0 14px}header{padding:18px 0}.pill{font-size:10px;padding:5px 8px}.brand{font-size:16px}.intro{padding:28px 4px 22px}h1{font-size:29px}.intro p{font-size:14px}.steps{gap:8px;padding:14px 12px;font-size:11px}.step{gap:6px}.connector{min-width:8px}.workspace{padding:16px}.cardhead{padding:18px 20px}.drop{padding:24px 12px}.drop strong{font-size:16px}.actionbar{padding:16px}.statusbox{padding:0 16px 16px}footer{flex-direction:column;gap:5px}.primary,.download{flex:1}.details{padding:16px}}
-</style></head><body data-state="ready"><div class="shell"><header><div class="brand"><img class="brandmark" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAQK0lEQVR4AQEgEN/vAAAAAAAAAAAAAAAAABdsUyAXbFOPF2xTzxdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xTzxdsU48XbFMgAAAAAAAAAAAAAAAAAAAAAAAAAAAAF2xTYBdsU+8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPvF2xTYAAAAAAAAAAAAAAAAAAXbFNgF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU2AAAAAAABdsUyAXbFPvF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU+8XbFMgABdsU48XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFOPABdsU88XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/JnVd/+Ls5f/i7OX/JnVd/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPPABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8mdV3/4uzl/+Ls5f8mdV3/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/yZ1Xf/i7OX/4uzl/yZ1Xf8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/yZ1Xf/i7OX/4uzl/yZ1Xf9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8mdV3/4uzl/+Ls5f8mdV3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8mdV3/4uzl/+Ls5f8mdV3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/yZ1Xf/i7OX/4uzl/yZ1Xf9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/yZ1Xf/i7OX/4uzl/yZ1Xf8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8mdV3/4uzl/+Ls5f8mdV3/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU88XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/JnVd/+Ls5f/i7OX/JnVd/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPPABdsU48XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFOPABdsUyAXbFPvF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU+8XbFMgAAAAAAAXbFNgF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU2AAAAAAAAAAAAAAAAAAF2xTYBdsU+8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPvF2xTYAAAAAAAAAAAAAAAAAAAAAAAAAAAABdsUyAXbFOPF2xTzxdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xTzxdsU48XbFMgAAAAAAAAAAAAAAAAhAtpXddG2sMAAAAASUVORK5CYII=" width="35" height="35" alt="" aria-hidden="true">BareMP3<span style="font-size:11px;color:#788371;font-weight:400;letter-spacing:0"> / audio</span></div><span class="pill"><span class="dot"></span>Runs on your device</span></header><main><section class="intro"><div><div class="eyebrow">MP3 metadata cleaner</div><h1>Keep the audio. Clear the extras.</h1><p>Remove embedded tags and artwork from your MP3s.<br>Get a clean ZIP, with every filename kept intact.</p></div></section><nav class="steps" aria-label="Cleaning steps"><div class="step active" id="step1"><b>1</b>Add files</div><span class="connector"></span><div class="step" id="step2"><b>2</b>Clean metadata</div><span class="connector"></span><div class="step" id="step3"><b>3</b>Download ZIP</div></nav><div class="layout"><section class="card" aria-label="MP3 cleaner"><div class="cardhead"><h2>Your files</h2><span class="muted">MP3 + ZIP</span></div><div class="workspace"><div class="drop" id="drop"><div class="uploadicon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg></div><strong>Drop your audio here</strong><p>One MP3, a whole batch, or a ZIP archive.</p><label class="choose">Browse files <span aria-hidden="true">↗</span><input id="files" class="visually-hidden" type="file" accept=".mp3,.zip,audio/mpeg,application/zip" multiple></label><div class="formats"><span>MP3</span><span>ZIP</span> · up to 250 MB total</div></div><div class="selection">Selected files <span id="count">0 files · 0 MB</span></div><div class="empty" id="empty">Your files will appear here.</div><ul id="queue" aria-label="Selected files"></ul></div><div class="actionbar"><div class="actions"><button id="clean" class="primary" disabled>Clean & build ZIP <span aria-hidden="true">→</span></button><a id="download" class="download" hidden>Download cleaned ZIP <span aria-hidden="true">↓</span></a><button id="reset" class="secondary">Clear all</button></div><p id="status" role="status" aria-live="polite">Add files to get started.</p></div><div class="statusbox" id="statusbox" hidden><progress id="progress" aria-label="Cleaning progress" value="0" max="1" hidden></progress><div id="resultshead" class="resultshead" hidden>FILE RESULTS</div><ul id="results" aria-label="Cleaning results"></ul></div></section><aside class="sidebar"><section class="card side"><h2>A little less attached.</h2><div class="feature"><span class="check">✓</span><div><strong>Embedded tags removed</strong><p>Clear titles, artists, comments, URLs, lyrics and cover artwork.</p></div></div><div class="feature"><span class="check">✓</span><div><strong>Your filenames, unchanged</strong><p>Original MP3 names and ZIP folder paths stay intact.</p></div></div><div class="feature"><span class="check">✓</span><div><strong>No audio re-encoding</strong><p>Audio frames are copied, without converting or recompressing.</p></div></div><div class="feature"><span class="check">✓</span><div><strong>Private by default</strong><p>No upload to a server. Works offline, right in your browser.</p></div></div></section><div class="asidefoot"><strong>Always packaged as a ZIP</strong><p>One file or hundreds — your cleaned MP3s arrive together in a single download.</p></div></aside></div><details class="details"><summary>What gets removed — and what stays?</summary><p>Supported ID3v1/v2, APEv1/v2 and Lyrics3 tags, artwork, and Xing/Info/VBRI information frames at the start of audio sections are removed. Each output is checked for complete audio frames; archive entries are checked for size and checksum integrity. Removing that information frame can affect gapless playback, seeking or duration estimates.</p><p>Audio content, filenames, spoken information, watermarks and identifiers hidden within audio frames remain. This does not guarantee anonymity or removal of every possible hidden identifier.</p><p>Browser uploads do not carry your original macOS download-source attributes. Your browser or macOS may add new download attributes to the ZIP or extracted files; this page cannot clear filesystem attributes.</p><p>New ZIP entries use a fixed date and contain no comments, extra fields or macOS sidecar files. Duplicate output paths stop the batch rather than overwrite a file. Unsupported or structurally invalid MP3s are excluded, with a reason shown in the results.</p><p>Batch limits: 200 MP3s, 250 MB input, 500 MB expanded audio. ZIPs inside ZIPs are not processed. Encrypted, multi-volume and ZIP64 archives are unsupported.</p></details></main><footer><span>Your originals stay untouched. Your files stay on your device.</span><span>BareMP3 · ZIP support by fflate (MIT)</span></footer></div><!-- fflate 0.8.2 license:
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f5ee"><title>BareMP3 — MP3 Metadata Cleaner</title><link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAQK0lEQVR4AQEgEN/vAAAAAAAAAAAAAAAAABdsUyAXbFOPF2xTzxdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xTzxdsU48XbFMgAAAAAAAAAAAAAAAAAAAAAAAAAAAAF2xTYBdsU+8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPvF2xTYAAAAAAAAAAAAAAAAAAXbFNgF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU2AAAAAAABdsUyAXbFPvF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU+8XbFMgABdsU48XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFOPABdsU88XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/JnVd/+Ls5f/i7OX/JnVd/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPPABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8mdV3/4uzl/+Ls5f8mdV3/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/yZ1Xf/i7OX/4uzl/yZ1Xf8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/yZ1Xf/i7OX/4uzl/yZ1Xf9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8mdV3/4uzl/+Ls5f8mdV3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8mdV3/4uzl/+Ls5f8mdV3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/yZ1Xf/i7OX/4uzl/yZ1Xf9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/yZ1Xf/i7OX/4uzl/yZ1Xf8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8mdV3/4uzl/+Ls5f8mdV3/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU88XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/JnVd/+Ls5f/i7OX/JnVd/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPPABdsU48XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFOPABdsUyAXbFPvF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU+8XbFMgAAAAAAAXbFNgF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU2AAAAAAAAAAAAAAAAAAF2xTYBdsU+8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPvF2xTYAAAAAAAAAAAAAAAAAAAAAAAAAAAABdsUyAXbFOPF2xTzxdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xTzxdsU48XbFMgAAAAAAAAAAAAAAAAhAtpXddG2sMAAAAASUVORK5CYII="><style>:root{
+  /* ===== Wireframe Box design system v3 =====
+     Colours, font and type sizes: unchanged from bot/web/static/tokens.css (frozen by check_ds.py).
+     New look: even rounded corners, bordered boxes, one hard offset shadow, Droplert-style rows,
+     tiles, chips, pills, segmented controls, inputs with a clear button, two-button CTAs.
+     Rules (enforced by check_ds.py): this :root block is the ONLY place for raw values; components use
+     tokens only; screens use only the classes below; phone layout comes from container queries
+     (container "ui" on .app, on every .scrim and on .doc-frame), breakpoints 900 and 620. */
+
+  /* ink and paper (unchanged, frozen) */
+  --ink:#1a1a1a;--graphite:#4d4d4d;--steel:#6e6e6e;--ash:#cfcfcf;--mist:#ececec;--paper:#f7f7f7;--white:#ffffff;
+  --scrim:rgba(26,26,26,.32);
+  /* functional colours (unchanged, frozen): green = profit / success only; red = loss / danger / live only */
+  --green:#15803d;--green-fill:#16a34a;--red:#b91c1c;--red-fill:#dc2626;
+  /* type (unchanged, frozen) */
+  --font:Verdana,Geneva,"DejaVu Sans",sans-serif;
+  --fs-2xs:9px;--fs-xs:10px;--fs-s:11px;--fs-m:12px;--fs-l:14px;--fs-xl:16px;--fs-2xl:20px;--fs-3xl:24px;--fs-4xl:32px;--fs-hero:44px;
+  --fs-min:var(--fs-m);--fs-input:var(--fs-m);
+  --lh-none:1;--lh-tight:1.15;--lh-s:1.3;--lh:1.45;--lh-l:1.55;
+  --fw:400;--fw-b:700;
+  --ls-label:.04em;--ls-btn:.03em;--ls-wide:.1em;--ls-none:normal;
+  /* spacing (unchanged scale) */
+  --s0:2px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;
+  --pad-card:var(--s4);--gutter:var(--s5);
+  /* corners: even, not hand-drawn */
+  --r-xs:4px;--r-s:6px;--r-ctl:10px;--r-card:14px;--r-sheet:20px;--r-pill:999px;--r-round:50%;
+  /* borders (unchanged) */
+  --bw:2px;--bw-fine:1.5px;--bw-hair:1px;
+  /* one hard offset shadow, three depths; focus ring for dark surfaces */
+  --sh-s:2px 2px 0 var(--ink);--sh:3px 3px 0 var(--ink);--sh-l:4px 5px 0 var(--ink);--sh-none:0 0 0 var(--ink);
+  --sh-focus:inset 0 0 0 4px var(--white);
+  /* control heights (unchanged) */
+  --h-tag:20px;--h-badge:16px;--h-chip:28px;--h:36px;--h-cta:44px;--tap:44px;--h-bar:8px;--h-bar-l:12px;
+  /* icons, badges and marks */
+  --icon-xs:12px;--icon-s:16px;--badge-s:22px;--icon-m:28px;--icon-brand:30px;--icon-l:36px;--icon-xl:48px;--dot:10px;--dot-s:8px;
+  /* switch geometry */
+  --sw-w:40px;--sw-h:22px;--sw-knob:14px;--sw-travel:18px;
+  /* widths and heights */
+  --w-page:1388px;--w-narrow:800px;--w-form:520px;--w-dialog:480px;--w-modal:1000px;--w-rail:260px;--w-rail-s:200px;--w-feed:420px;--fr-main:4fr;--fr-feed:3fr;--w-url:300px;
+  --w-label:90px;--w-measure:72ch;--w-compare-l:140px;--fr-compare:1.4fr;--w-act:64px;--w-input-min:220px;
+  --h-topbar:56px;--h-topbar-2:130px;--h-view:100dvh;--h-scroll:452px;--h-feed-min:320px;--h-chart:180px;
+  /* layers */
+  --z-cell:3;--z-sticky:4;--z-corner:5;--z-top:6;--z-modal:10;--z-confirm:20;
+  /* chart strokes */
+  --stroke:2;--stroke-fine:1.5;--dash:4 3;
+  /* texture */
+  --hatch:repeating-linear-gradient(-45deg,var(--mist) 0 2px,transparent 2px 8px);--hatch-step:11.3137px;
+  --fade-w:48px;--fade-on:100% 0;--fade-off:0 0;--clip-half:50%;
+  /* motion */
+  --dur:.15s;--dur-m:.38s;--dur-arrive:.5s;--dur-l:.6s;--dur-loop:1s;--dur-pulse:1.6s;
+  --ease:cubic-bezier(.22,.9,.3,1);--press:3px;--lift:-1px;
+  --arrive-y:-5px;--enter-x:10px;--enter-y:18px;--enter-scale:.97;--pop-scale:.4;--slide-x:30px;--sheet-y:35px;
+  --ring-from:.7;--ring-to:2.1;--rot-flip:180deg;--rot-diamond:45deg;--diamond-scale:.8;--o-dim:.75;
+  /* the one chevron (raw colour is legal only here) */
+  --chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' fill='none' stroke='%231a1a1a' stroke-width='2'/%3E%3C/svg%3E");
+
+  /* doc-only tokens (used by doc.css, the documentation frame; never by screens) */
+  --s7:48px;--w-phone:390px;--w-swatch:72px;--w-tablet:768px;--h-swatch:48px;--w-doc-min:560px;--h-doc-frame:600px;--z-doc:30;
+}
+
+/* ---------- base (frozen list of non-class selectors) ---------- */
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:var(--fs-s);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p{margin:0}
+a{color:var(--ink)}
+/* the hidden attribute must beat class-driven display (.stack-s, .callouts, .scrim …): the second and last accepted !important */
+[hidden]{display:none!important}
+.app{container:ui/inline-size;min-height:100%;background:var(--paper)}
+
+/* ---------- text ---------- */
+.title-xl{font-size:var(--fs-4xl);font-weight:var(--fw-b);line-height:var(--lh-tight)}
+.title-l{font-size:var(--fs-2xl);font-weight:var(--fw-b);line-height:var(--lh-s);text-transform:uppercase}
+.title-m{font-size:var(--fs-xl);font-weight:var(--fw-b);line-height:var(--lh-s);text-transform:uppercase}
+.title-s{font-size:var(--fs-l);font-weight:var(--fw-b);text-transform:uppercase;letter-spacing:var(--ls-label);line-height:var(--lh-s)}
+/* one uppercase label style (C5): every label-like part shares these selector lists */
+.label,.label-s,.field-label,.tile-lab,.kv dt,.check-name,.compare-h,.compare-cap,.divider-label,.table th,.key,.switch-lock{font-weight:var(--fw-b);text-transform:uppercase;letter-spacing:var(--ls-label);line-height:var(--lh-s)}
+.label,.field-label,.kv dt,.check-name,.compare-h,.divider-label,.switch-lock{font-size:var(--fs-xs)}
+.label-s,.tile-lab,.table th,.key,.compare-cap{font-size:var(--fs-2xs)}
+.label,.label-s,.field-label,.tile-lab,.kv dt,.table th,.switch-lock{color:var(--graphite)}
+.kicker{font-size:var(--fs-xs);font-weight:var(--fw-b);text-transform:uppercase;letter-spacing:var(--ls-wide);color:var(--steel)}
+.lead{font-size:var(--fs-m);color:var(--graphite);line-height:var(--lh-l)}
+.small{font-size:var(--fs-xs);color:var(--steel)}
+.muted{color:var(--steel)}
+.strong{font-weight:var(--fw-b)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.pos{color:var(--green)}
+.neg{color:var(--red)}
+.zero{color:var(--ink)}
+.hero-num,.big-num{font-weight:var(--fw-b);line-height:var(--lh-tight);font-variant-numeric:tabular-nums}
+.hero-num{font-size:var(--fs-hero)}
+.big-num{font-size:var(--fs-3xl)}
+
+/* ---------- layout ---------- */
+.page,.page-narrow{margin:0 auto;padding:var(--s4) var(--gutter) var(--s6)}
+.page{max-width:var(--w-page)}
+.page-narrow{max-width:var(--w-narrow)}
+.page-form{max-width:var(--w-form);margin:0 auto;padding:var(--s6) var(--gutter)}
+.stack,.stack-s,.stack-l{display:flex;flex-direction:column}
+.stack{gap:var(--s4)}
+.stack-s{gap:var(--s2)}
+.stack-l{gap:var(--s5)}
+.cluster{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2)}
+.spread{display:flex;align-items:center;justify-content:space-between;gap:var(--s3)}
+/* a spread row whose two parts do not fit side by side: the right part (the feed's Full activity link, a side card's Stop new trades
+   switch) takes its own row, right-aligned, whole and on one line, instead of squeezing ("Stop new / trades") or floating
+   between two legend lines; both side cards then match (VFIX header-dashboard-7, -11) */
+.spread:has(.cluster),.spread:has(.switch){flex-wrap:wrap}
+.spread>.cluster~.btn-link,.spread>.switch{margin-left:auto}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3)}
+.cols-2{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5)}
+/* the feed column grows with the page (4:3), never below --w-feed, so its 7-column table fits at 1280 without sideways scroll (VFIX header-dashboard-3) */
+.grid-dash{display:grid;grid-template-columns:minmax(0,var(--fr-main)) minmax(var(--w-feed),var(--fr-feed));gap:var(--s5);align-items:start}
+.grid-dash-main{display:flex;flex-direction:column;gap:var(--s5);min-width:0}
+.sticky-col{position:sticky;top:calc(var(--h-topbar) + var(--s3));max-height:calc(var(--h-view) - var(--h-topbar) - var(--s5));min-height:var(--h-feed-min);display:flex;flex-direction:column}
+.foot{display:flex;justify-content:center;align-items:center;gap:var(--s3);padding:var(--s4) 0;font-size:var(--fs-xs);color:var(--steel);text-align:center;flex-wrap:wrap}
+
+/* ---------- shared box (C6): one border/radius/background source, three shadow depths ---------- */
+.box,.panel,.table-wrap,.checks,.compare,.chart,.item,.callout,.tile,.card,.dialog,.modal{background:var(--white);border:var(--bw) solid var(--ink);border-radius:var(--r-ctl)}
+.box-raised,.card,.item{box-shadow:var(--sh)}
+.box-raised-s,.tile,.callout{box-shadow:var(--sh-s)}
+.box-raised-l,.dialog,.modal{box-shadow:var(--sh-l)}
+
+/* ---------- top bar ---------- */
+.topbar{background:var(--white);border-bottom:var(--bw) solid var(--ink);position:sticky;top:0;z-index:var(--z-top)}
+.topbar-in{max-width:var(--w-page);min-height:var(--h-topbar);margin:0 auto;padding:var(--s2) var(--gutter);display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap}
+.topbar-l,.topbar-r{display:flex;align-items:center;gap:var(--s2)}
+/* actions keep to the right edge at every width; on desktop .topbar-c already fills the gap, so nothing moves there.
+   At 900 px and below, when they do not fit beside the mode pill they wrap to their own row, right-aligned (DS-fix-livepill) */
+.topbar-r{margin-left:auto}
+.topbar-c{flex:1;display:flex;justify-content:center;min-width:0}
+.brand{display:inline-flex;align-items:center;gap:var(--s2);border:var(--bw) solid var(--ink);border-radius:var(--r-s);padding:var(--s0) var(--s2);box-shadow:var(--sh-s);background:var(--white);font-weight:var(--fw-b);font-size:var(--fs-m);letter-spacing:var(--ls-wide);text-decoration:none;white-space:nowrap}
+.brand-logo{width:var(--icon-brand);height:var(--icon-brand);flex:0 0 auto}
+.logo{height:var(--icon-xs);width:auto;flex:0 0 auto}
+.btn-pri .logo,.btn-danger .logo{background:var(--white);border-radius:var(--r-pill);padding:var(--s0) var(--s1);box-sizing:content-box}
+.icon-link{display:inline-grid;place-items:center;width:var(--icon-m);height:var(--icon-m);border:var(--bw) solid var(--ink);border-radius:var(--r-s);background:var(--white);box-shadow:var(--sh-s);color:var(--ink)}
+.icon-link img{width:var(--icon-s);height:var(--icon-s)}
+.icon-link.is-fallback{background:var(--paper)}
+.icon-link.is-fallback::before{content:"";width:var(--icon-xs);border-top:var(--bw) solid var(--ink)}
+/* the mode pill is ONE line at every width (a pill never wraps; LIVE always reads "LIVE · real money"). Where it does not fit beside
+   the actions, the actions wrap to their own row (.topbar-r) and fitHeader may drop the brand (.is-tight) (DS-fix-livepill) */
+.tag.mode{gap:var(--s1);border-width:var(--bw);border-style:dashed;font-size:var(--fs-min);line-height:var(--lh-tight);box-shadow:var(--sh-none)}
+.tag.mode.is-live{border-style:solid;border-color:var(--red-fill);background:var(--red-fill);color:var(--white)}
+.mode-sub{font-weight:var(--fw);text-transform:none;color:var(--steel)}
+.mode.is-live .mode-sub{color:var(--white)}
+/* fit state (bot: body.htight): set by the app when even two rows do not fit */
+.topbar.is-tight .brand{display:none}
+
+/* ---------- buttons ---------- */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);height:var(--h);padding:0 var(--s4);font-family:var(--font);font-size:var(--fs-m);font-weight:var(--fw-b);letter-spacing:var(--ls-btn);text-transform:uppercase;white-space:nowrap;color:var(--ink);background:var(--white);border:var(--bw) solid var(--ink);border-radius:var(--r-ctl);box-shadow:var(--sh);cursor:pointer;text-decoration:none;transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease)}
+.btn:active{transform:translate(var(--press),var(--press));box-shadow:var(--sh-none)}
+.btn-pri{background:var(--ink);color:var(--white)}
+.btn-danger{background:var(--red-fill);color:var(--white)}
+.btn-kill{color:var(--red);border-color:var(--red-fill);box-shadow:var(--sh-s)}
+.btn-sm{height:var(--h-chip);padding:0 var(--s3);font-size:var(--fs-xs);box-shadow:var(--sh-s)}
+.btn-xl{height:var(--h-cta);padding:0 var(--s5);font-size:var(--fs-l)}
+.btn-block{width:100%}
+.btn-icon{width:var(--h);padding:0;box-shadow:var(--sh-s)}
+/* a text link stays a text link at every size: .btn-link comes AFTER .btn-sm/.btn-xl/.btn-icon so its height, padding, border and shadow resets win (same specificity); .btn-sm keeps only its smaller type. Before this, "Log out" etc. drew a 2px shadow with no border (DS-fix-halflink). flex-shrink:0 because with no padding left to give, a squeezed link would push its words out of its box (the row's other side wraps instead) */
+.btn-link{flex-shrink:0;height:auto;min-height:var(--s5);padding:0;border:0;background:transparent;box-shadow:var(--sh-none);text-decoration:underline;text-underline-offset:var(--s0)}
+.btn-link:active{transform:none}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--white);box-shadow:var(--sh-none);transform:translate(var(--press),var(--press))}
+.btn[aria-haspopup=dialog][aria-expanded=true]{border-style:dashed;box-shadow:var(--sh-none)}
+.btn:disabled{background:var(--hatch);color:var(--steel);border-style:dashed;border-color:var(--steel);box-shadow:var(--sh-none);cursor:not-allowed;transform:none}
+.btn[aria-busy=true]{background:var(--hatch);color:var(--graphite);border-style:solid;border-color:var(--ink);cursor:progress;animation:hatch var(--dur-loop) linear infinite}
+.btn[aria-busy=true]:active{transform:none;box-shadow:var(--sh)}
+/* a disabled or busy link is plain words (steel / graphite): no hatched box, no shadow, no underline */
+.btn-link:disabled,.btn-link[aria-busy=true],.btn-link[aria-busy=true]:active{background:transparent;box-shadow:var(--sh-none);text-decoration:none;animation:none}
+/* a ghost button is flat at every size: .btn-ghost comes AFTER .btn-sm/.btn-xl/.btn-icon (same pattern as .btn-link) 
+   and after the state rules, so .btn-sm's shadow no longer wins.
+   With no shadow there is nothing to lift into or press down onto: no hover lift, no press shift; feedback is the border
+   going ink (hover, press) and a mist fill while pressed. this block sits AFTER .btn[aria-busy=true]:active
+   (same 0,3,0 specificity) so a busy ghost pressed stays flat too */
+.btn-ghost{box-shadow:var(--sh-none);border-color:var(--steel)}
+.btn.btn-ghost:active{transform:none;box-shadow:var(--sh-none)}
+.btn.btn-ghost:not(:disabled):not([aria-busy=true]):active{background:var(--mist);border-color:var(--ink)}
+.icon,.chev{flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:var(--stroke)}
+.icon{width:var(--icon-s);height:var(--icon-s)}
+.chev{width:var(--icon-xs);height:var(--icon-xs);transition:transform var(--dur) var(--ease)}
+.dot-new{width:var(--dot-s);height:var(--dot-s);border-radius:var(--r-round);background:var(--red-fill);border:var(--bw-fine) solid var(--white);position:absolute;top:calc(var(--s1) * -1);right:calc(var(--s1) * -1)}
+.has-dot{position:relative}
+/* two-button CTA (M4, C18): secondary first in the markup, primary last */
+.btn-pair{display:flex;gap:var(--s3);flex-wrap:wrap;justify-content:flex-end;align-items:center}
+.btn-pair-even{display:grid;grid-template-columns:1fr 1fr}
+
+/* ---------- form ---------- */
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4)}
+.fields-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fields-1{grid-template-columns:1fr}
+.field{display:flex;flex-direction:column;gap:var(--s1);min-width:0}
+.field-wide{grid-column:1/-1}
+.field-label{display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap}
+/* a whole-sentence label (bot: the redirect-URL sentence), same colour and size, no caps or bold */
+.field-label-plain{text-transform:none;letter-spacing:var(--ls-none);font-weight:var(--fw)}
+.input{position:relative;display:flex;align-items:center;gap:var(--s1);height:var(--h);padding:0 var(--s2) 0 var(--s3);background:var(--white);border:var(--bw) solid var(--ink);border-radius:var(--r-ctl);transition:box-shadow var(--dur) var(--ease)}
+.input:focus-within{box-shadow:var(--sh)}
+.input input{flex:1;min-width:0;height:100%;border:0;outline:0;background:transparent;font-family:var(--font);font-size:var(--fs-input);color:var(--ink);padding:0;text-overflow:ellipsis}
+.input input::placeholder{color:var(--steel)}
+.input input[type=number]{appearance:textfield;-moz-appearance:textfield}
+.input input::-webkit-inner-spin-button,.input input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.input-cap input{text-transform:uppercase}
+.input-lg{height:var(--h-cta)}
+.input-pre,.input-suf{color:var(--steel);font-weight:var(--fw-b)}
+.input-clear{display:inline-grid;place-items:center;width:var(--icon-m);height:var(--icon-m);border-radius:var(--r-s);border:0;background:transparent;color:var(--steel);font-family:var(--font);font-size:var(--fs-m);cursor:pointer}
+.input-clear:focus-visible{outline:var(--bw) solid var(--ink);outline-offset:calc(var(--bw) * -1)}
+.input.is-bad{border-color:var(--red-fill)}
+.input.is-bad .input-pre,.input.is-bad .input-suf{color:var(--red)}
+.input:has(input[readonly]){background:var(--paper)}
+.input:has(input:disabled){background:var(--hatch);border-style:dashed;border-color:var(--steel)}
+.input:has(input:disabled) input{color:var(--steel)}
+.input:has(input:disabled) .input-clear{display:none}
+/* input + one or more buttons; the buttons drop to the next line when the row is too narrow */
+.input-row{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center}
+.input-row .input{flex:1 1 var(--w-input-min);min-width:0}
+/* a read-only value to copy (Kite redirect URL) wants the whole width: in a narrow column Copy moves under it, so the URL is not cut (VFIX settings-redirect-url-clipped) */
+.input-row .input:has(input[readonly]){flex-basis:var(--w-url)}
+.select{appearance:none;-webkit-appearance:none;height:var(--h);padding:0 var(--s6) 0 var(--s3);background:var(--white) var(--chev) no-repeat right var(--s3) center/var(--icon-xs);border:var(--bw) solid var(--ink);border-radius:var(--r-ctl);font-family:var(--font);font-size:var(--fs-input);text-transform:uppercase;color:var(--ink);cursor:pointer}
+.select:focus-visible{outline:0;box-shadow:var(--sh)}
+.select:disabled{background-color:transparent;background-image:var(--chev),var(--hatch);background-repeat:no-repeat,repeat;background-position:right var(--s3) center,0 0;background-size:var(--icon-xs),auto;border-style:dashed;border-color:var(--steel);color:var(--steel);cursor:not-allowed}
+.select.is-bad{border-color:var(--red-fill)}
+.select-sm{height:var(--h-chip);font-size:var(--fs-xs)}
+.textarea{display:block;width:100%;min-height:calc(var(--h) * 2);padding:var(--s2) var(--s3);background:var(--white);border:var(--bw) solid var(--ink);border-radius:var(--r-ctl);font-family:var(--font);font-size:var(--fs-input);line-height:var(--lh);color:var(--ink);resize:vertical}
+.textarea:focus-visible{outline:0;box-shadow:var(--sh)}
+.textarea:disabled{background:var(--hatch);border-style:dashed;border-color:var(--steel);color:var(--steel);cursor:not-allowed}
+/* hints: state glyphs come from CSS, never typed in the text (C12) */
+.hint{font-size:var(--fs-xs);color:var(--graphite);line-height:var(--lh-s)}
+.hint-bad{color:var(--red);font-weight:var(--fw-b)}
+.hint-bad::before{content:"✕ "}
+.hint-ok{color:var(--green);font-weight:var(--fw-b)}
+.hint-ok::before{content:"✓ "}
+.hint-warn{color:var(--ink)}
+.hint-warn::before{content:"! ";font-weight:var(--fw-b)}
+.hint-pend{color:var(--ink);border-left:var(--bw) solid var(--ink);padding-left:var(--s2)}
+.hint-note{color:var(--steel)}
+.hint-busy{color:var(--graphite)}
+.hint-busy::after{content:"…"}
+.hint-echo{font-variant-numeric:tabular-nums;color:var(--ink)}
+.hint-echo::before{content:"= "}
+.hint-echo.is-bad{color:var(--red);font-weight:var(--fw-b)}
+/* switch: label + hidden checkbox, or button[role=switch][aria-checked] */
+.switch{position:relative;display:flex;align-items:flex-start;gap:var(--s3);border:0;background:transparent;padding:0;font-family:var(--font);font-size:inherit;text-align:left;color:var(--ink);cursor:pointer}
+.switch input,.seg-opt input{position:absolute;opacity:0;width:0;height:0;margin:0}
+.switch-track{position:relative;flex:0 0 auto;width:var(--sw-w);height:var(--sw-h);border:var(--bw) solid var(--ink);border-radius:var(--r-pill);background:var(--white);transition:background var(--dur) var(--ease)}
+.switch-track::after{content:"";position:absolute;top:var(--s0);left:var(--s0);width:var(--sw-knob);height:var(--sw-knob);border-radius:var(--r-round);background:var(--ink);transition:transform var(--dur) var(--ease)}
+.switch input:checked+.switch-track,.switch[aria-checked=true] .switch-track{background:var(--ink)}
+.switch input:checked+.switch-track::after,.switch[aria-checked=true] .switch-track::after{background:var(--white);transform:translateX(var(--sw-travel))}
+.switch:focus-visible{outline:0}
+.switch input:focus-visible+.switch-track,.switch:focus-visible .switch-track{outline:var(--bw) solid var(--ink);outline-offset:var(--s0)}
+.switch input:disabled+.switch-track,.switch:disabled .switch-track,.switch[aria-busy=true] .switch-track{background:var(--hatch);border-style:dashed;border-color:var(--steel)}
+.switch:has(input:disabled),.switch:disabled{cursor:not-allowed}
+.switch[aria-busy=true]{cursor:progress}
+.switch[aria-busy=true] .switch-track{animation:hatch var(--dur-loop) linear infinite}
+.switch-text{display:flex;flex-direction:column;gap:var(--s0);font-weight:var(--fw-b);font-size:var(--fs-m)}
+.switch-sub{font-weight:var(--fw);font-size:var(--fs-xs);color:var(--graphite)}
+/* locked look: a disabled control's own words go steel (bot .off), no opacity */
+.switch:has(input:disabled) .switch-text,.switch:disabled .switch-text{color:var(--steel)}
+.field:has(input:disabled,select:disabled) .field-label{color:var(--steel)}
+.switch-lock{display:inline-flex;align-items:center;min-height:var(--h-tag)}
+
+/* ---------- segmented control: radios, tabs and page nav share one look (C4) ---------- */
+.seg{display:flex;gap:var(--s1);padding:var(--s1);border:var(--bw) solid var(--ink);border-radius:var(--r-ctl);background:var(--white)}
+.seg-opt{position:relative;flex:1;display:inline-flex;align-items:center;justify-content:center;min-height:var(--h-chip);padding:0 var(--s3);border:0;border-radius:var(--r-s);background:transparent;font-family:var(--font);font-size:var(--fs-xs);font-weight:var(--fw-b);text-transform:uppercase;letter-spacing:var(--ls-label);color:var(--ink);text-decoration:none;white-space:nowrap;cursor:pointer}
+.seg-opt[aria-selected=true],.seg-opt[aria-current=page],.seg-opt:has(input:checked){background:var(--ink);color:var(--white)}
+/* focus: inset ink ring + white inner ring, visible on white AND on the selected (ink) option, never clipped */
+.seg-opt:focus-visible,.seg-opt:has(input:focus-visible){outline:var(--bw) solid var(--ink);outline-offset:calc(var(--bw) * -1);box-shadow:var(--sh-focus)}
+.seg-opt:has(input:disabled){background:var(--hatch);color:var(--steel);cursor:not-allowed}
+.seg-opt:has(input:checked:disabled){background:var(--graphite);color:var(--white)}
+.seg-opt.is-dirty::after,.seg-opt.is-bad::after{content:" •"}
+.seg-opt.is-bad{color:var(--red);box-shadow:inset 0 calc(var(--bw) * -1) 0 var(--red-fill)}
+.seg-opt.is-bad[aria-selected=true]{color:var(--white)}
+.seg-opt.is-bad:focus-visible{box-shadow:inset 0 calc(var(--bw) * -1) 0 var(--red-fill),var(--sh-focus)}
+.seg-scroll{overflow-x:auto;scrollbar-width:none}
+.seg-nav{overflow-x:auto;scrollbar-width:none}
+.seg-nav .seg-opt{flex:0 0 auto}
+
+/* ---------- tags, chips, counts, badges ---------- */
+.tag{display:inline-flex;align-items:center;height:var(--h-tag);padding:0 var(--s2);border:var(--bw-fine) solid var(--ink);border-radius:var(--r-s);background:var(--white);font-size:var(--fs-2xs);font-weight:var(--fw-b);text-transform:uppercase;letter-spacing:var(--ls-label);white-space:nowrap;vertical-align:middle;color:var(--ink)}
+.tag-dark{background:var(--ink);color:var(--white)}
+.tag-bad{border-color:var(--red-fill);color:var(--red)}
+.tag-ok{border-color:var(--green-fill);color:var(--green)}
+.tag-dash{border-style:dashed;color:var(--graphite)}
+.tag-pill{border-radius:var(--r-pill);box-shadow:var(--sh-s)}
+.tag-corner{position:absolute;top:calc(var(--s2) * -1);left:var(--s3);height:var(--h-badge);padding:0 var(--s1);border-radius:var(--r-xs)}
+.tag.pos{border-color:var(--green-fill)}
+.tag.neg{border-color:var(--red-fill)}
+.count{color:var(--steel);font-weight:var(--fw)}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.chip{display:inline-flex;align-items:center;gap:var(--s1);height:var(--h-chip);padding:0 var(--s3);border:var(--bw-fine) solid var(--ink);border-radius:var(--r-pill);background:var(--white);font-family:var(--font);font-size:var(--fs-xs);font-weight:var(--fw-b);text-transform:uppercase;letter-spacing:var(--ls-label);color:var(--ink);white-space:nowrap;cursor:pointer}
+.chip[aria-pressed=false]{border-color:var(--steel)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.chip:disabled{background:var(--hatch);border-style:dashed;border-color:var(--steel);color:var(--steel);cursor:not-allowed}
+.chip-n{font-weight:var(--fw);opacity:var(--o-dim)}
+/* one round badge (C13): callout icon, step number, ok mark, square avatar */
+.badge{flex:0 0 auto;display:inline-grid;place-items:center;width:var(--badge-s);height:var(--badge-s);border:var(--bw-fine) solid var(--ink);border-radius:var(--r-round);background:var(--white);color:var(--ink);font-size:var(--fs-m);font-weight:var(--fw-b);line-height:var(--lh-tight);white-space:nowrap}
+.badge-m{width:var(--icon-m);height:var(--icon-m);border-width:var(--bw)}
+.badge-l{width:var(--icon-l);height:var(--icon-l);border-width:var(--bw)}
+.badge-xl{width:var(--icon-xl);height:var(--icon-xl);border-width:var(--bw);font-size:var(--fs-3xl);box-shadow:var(--sh)}
+.badge-sq{border-radius:var(--r-s);background:var(--paper);font-size:var(--fs-xs)}
+.badge-ink{background:var(--ink);color:var(--white)}
+.okmark{animation:pop var(--dur-l) var(--ease)}
+.okmark::before{content:"✓"}
+
+/* ---------- surfaces ---------- */
+.card{border-radius:var(--r-card);padding:var(--pad-card)}
+.card-flat-phone{border-radius:var(--r-card)}
+.panel{padding:var(--s3)}
+.panel-soft{background:var(--paper);border:var(--bw-fine) solid var(--ash);border-radius:var(--r-ctl);padding:var(--s3)}
+.box{padding:var(--s3)}
+.card-foot{display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap;margin-top:var(--s3);padding-top:var(--s3);border-top:var(--bw-fine) dashed var(--ash)}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s3);flex-wrap:wrap}
+.divider{display:flex;align-items:center;gap:var(--s2)}
+.divider::before,.divider::after{content:"";flex:1;border-top:var(--bw-fine) solid var(--ash)}
+.divider-label{border:var(--bw-fine) solid var(--ink);border-radius:var(--r-s);padding:var(--s0) var(--s2);background:var(--white)}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s2)}
+.tile{padding:var(--s2);display:flex;flex-direction:column;gap:var(--s0);min-width:0;overflow-wrap:anywhere}
+.tile-dark{background:var(--ink);color:var(--white)}
+.tile-dash{border-style:dashed;box-shadow:var(--sh-none)}
+.tile-num{font-size:var(--fs-l);font-weight:var(--fw-b);font-variant-numeric:tabular-nums;line-height:var(--lh-s)}
+.tile-dark .tile-lab,.tile-dark .tile-cap{color:var(--ash)}
+.tile-cap{font-size:var(--fs-xs);color:var(--steel);line-height:var(--lh-s)}
+
+/* ---------- list rows ---------- */
+.list{display:flex;flex-direction:column;gap:var(--s3)}
+.item{position:relative;display:flex;align-items:center;gap:var(--s3);padding:var(--s3)}
+.item-col{flex-direction:column;align-items:stretch}
+.item-top{display:flex;align-items:center;gap:var(--s3);width:100%}
+.item-head{display:flex;align-items:center;gap:var(--s3);flex:1;min-width:0;border:0;border-radius:var(--r-s);background:transparent;padding:0;font-family:var(--font);font-size:inherit;text-align:left;color:var(--ink);cursor:pointer}
+.item-head[aria-expanded=true] .chev,.tr-click[aria-expanded=true] .chev{transform:rotate(var(--rot-flip))}
+.item-act{flex:0 0 auto;min-width:var(--w-act)}
+.item-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:var(--s1)}
+.item-name{font-weight:var(--fw-b);font-size:var(--fs-m);display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap;min-width:0}
+.item-title{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* plain inline text, so "9:53 AM · Stop-loss" and "78 qty · ₹319.25" space the dot the same on both sides (VFIX header-dashboard-12); a tag keeps its own gap */
+.item-sub{display:block;font-size:var(--fs-xs);color:var(--steel);line-height:var(--lh)}
+.item-sub>.tag{margin-right:var(--s2)}
+.item-end{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:var(--s0)}
+.item-val{font-weight:var(--fw-b);font-size:var(--fs-l);font-variant-numeric:tabular-nums;white-space:nowrap}
+.item-was{font-size:var(--fs-xs);color:var(--steel);font-variant-numeric:tabular-nums;white-space:nowrap}
+.item-was s{color:var(--steel)}
+.item-detail{display:flex;flex-direction:column;gap:var(--s2);width:100%;margin-top:var(--s3);padding-top:var(--s3);border-top:var(--bw-fine) dashed var(--ash)}
+.item.is-quiet{border-color:var(--steel);box-shadow:var(--sh-none)}
+.item[aria-busy=true]{background:var(--hatch);animation:hatch var(--dur-loop) linear infinite}
+.item[aria-busy=true] .item-sub,.item[aria-busy=true] .item-was,.item[aria-busy=true] .small{color:var(--graphite)}
+/* "just arrived": one treatment for rows and list items (C11) */
+.item.is-new,.table .is-new td{background:var(--paper);animation:arrive var(--dur-arrive) var(--ease)}
+
+/* ---------- key/value ---------- */
+.kv{display:grid;grid-template-columns:minmax(var(--w-label),max-content) 1fr;gap:var(--s1) var(--s3);margin:0}
+.kv dd{margin:0;font-size:var(--fs-s)}
+.kv-sub{display:block;font-size:var(--fs-xs);color:var(--steel)}
+
+/* ---------- progress ---------- */
+.bar{height:var(--h-bar);border:var(--bw-fine) solid var(--ink);border-radius:var(--r-pill);background:var(--hatch);overflow:hidden}
+.bar-l{height:var(--h-bar-l)}
+.bar-fill{display:block;height:100%;width:var(--fill);background:var(--ink);transition:width var(--dur-l) var(--ease)}
+.bar-fill.neg{background:var(--red-fill)}
+.bar-msg{font-weight:var(--fw-b);color:var(--graphite);font-size:var(--fs-xs)}
+
+/* ---------- callouts (banners, notes, flash) ---------- */
+.callouts{display:flex;flex-direction:column;gap:var(--s2)}
+.callout{display:flex;align-items:flex-start;gap:var(--s3);padding:var(--s3)}
+.callout-quiet{border-color:var(--steel);box-shadow:var(--sh-none)}
+.callout-bad{border-color:var(--red-fill)}
+.callout-ok{border-color:var(--green-fill)}
+.callout-dark{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.callout-urgent{border-color:var(--red-fill);box-shadow:var(--sh-l)}
+.callout .badge{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.callout .badge:empty::before{content:"i"}
+.callout-safe .badge:empty::before{content:"✓"}
+.callout-bad .badge,.callout-urgent .badge{background:var(--red-fill);border-color:var(--red-fill)}
+.callout-bad .badge:empty::before,.callout-urgent .badge:empty::before{content:"!"}
+.callout-ok .badge{background:var(--green);border-color:var(--green)}
+.callout-ok .badge:empty::before{content:"✓"}
+.callout-dark .badge{background:var(--white);color:var(--ink);border-color:var(--white)}
+.callout-quiet .badge{background:var(--white);color:var(--ink);border-color:var(--ink)}
+.callout-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:var(--s1);overflow-wrap:anywhere}
+.callout-title{font-weight:var(--fw-b);font-size:var(--fs-m)}
+.callout-urgent .callout-title,.callout-bad .callout-title{color:var(--red)}
+.callout-sub{font-size:var(--fs-xs);color:var(--graphite)}
+.callout-dark .callout-sub{color:var(--ash)}
+.callout-actions{display:flex;gap:var(--s2);flex-wrap:wrap;align-items:center;flex:0 0 auto}
+.ticks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--s0);font-size:var(--fs-xs)}
+/* one explicit gap after the mark at every width (a trailing space is dropped when the mark ends a flex item; VFIX start-of-day-13) */
+.tick-ok::before,.tick-bad::before,.tick-warn::before,.tick-mid::before{font-weight:var(--fw-b);margin-right:var(--s1)}
+.tick-ok::before{content:"✓";color:var(--green)}
+.tick-bad::before{content:"✕";color:var(--red)}
+.tick-warn::before{content:"!";color:var(--red)}
+.tick-mid::before{content:"·";color:var(--steel)}
+.bullets{margin:0;padding-left:var(--s4);display:flex;flex-direction:column;gap:var(--s1)}
+
+/* ---------- dots, keys, heartbeat ---------- */
+.dot{position:relative;display:inline-block;width:var(--dot);height:var(--dot);border-radius:var(--r-round);background:var(--ink);flex:0 0 auto}
+.dot-ok{background:var(--green-fill)}
+.dot-bad{background:var(--red-fill)}
+.dot-off{background:var(--white);border:var(--bw-fine) solid var(--steel)}
+.dot-amb{background:var(--white);border:var(--bw-fine) dashed var(--ink)}
+.dot-edge{border:var(--bw-fine) solid var(--ink)}
+.dot-tick::after,.dot-ring::after{content:"";position:absolute;inset:0;border-radius:var(--r-round);border:var(--bw-fine) solid var(--ink);opacity:0}
+.dot-tick::after{animation:ring var(--dur-loop) var(--ease)}
+.dot-ring::after{animation:ring var(--dur-pulse) var(--ease) infinite}
+/* feed markers (M26): CHECK hollow steel round, IDEA hollow diamond, BUY/SELL ink square, SYSTEM steel round, WARN red */
+.key{display:inline-flex;align-items:center;gap:var(--s1);white-space:nowrap;color:var(--ink)}
+.key::before{content:"";width:var(--dot-s);height:var(--dot-s);border-radius:var(--r-round);background:var(--ink)}
+.key-check::before{background:var(--white);border:var(--bw-fine) solid var(--steel)}
+.key-idea::before{background:var(--white);border:var(--bw-fine) solid var(--ink);border-radius:0;transform:rotate(var(--rot-diamond)) scale(var(--diamond-scale))}
+.key-trade::before{border-radius:0}
+.key-sys::before{background:var(--steel)}
+.key-warn::before{background:var(--red-fill)}
+.key-chip{border:var(--bw-fine) solid var(--ink);border-radius:var(--r-xs);padding:0 var(--s1);height:var(--h-tag)}
+.key-chip.key-warn{border-color:var(--red-fill);color:var(--red)}
+.key-chip.key-sys,.key-chip.key-check{border-color:var(--steel);color:var(--graphite)}
+/* the dot stays beside the first line (baseline: its bottom sits on the text baseline, about cap height) and the words wrap in their own box; pretty wrapping keeps "AM IST" off a line of its own (VFIX header-dashboard-4) */
+.beat{display:flex;align-items:baseline;gap:var(--s2);font-size:var(--fs-xs);color:var(--graphite);flex-wrap:nowrap;text-transform:uppercase;text-wrap:pretty}
+
+/* ---------- tables ---------- */
+.table-wrap{overflow:auto;min-width:0;max-width:100%}
+.table-scroll{max-height:var(--h-scroll)}
+/* the capped feed: headers may wrap ("Why / detail") and cells keep 4 px sides, so all 7 columns fit the feed column; the last cell keeps 12 px clear of an overlay scrollbar (VFIX header-dashboard-3, dialogs-10) */
+.table-scroll .table th{white-space:normal}
+.table-scroll .table th,.table-scroll .table td{padding-left:var(--s1);padding-right:var(--s1)}
+.table-scroll .table th:last-child,.table-scroll .table td:last-child{padding-right:var(--s3)}
+/* keyboard-scrollable boxes: div.table-wrap.table-scroll (bot #feedl) or div.table-wrap.table-wrap-page (page tables that scroll sideways on phones), each [tabindex=0][role=region][aria-label] */
+.table-scroll[tabindex="0"]:focus-visible,.table-wrap-page[tabindex="0"]:focus-visible{outline:var(--bw) solid var(--ink);outline-offset:var(--s0)}
+/* full-page tables: the wrapper must not become the scroll box, so th can stick under the top bar */
+.table-wrap-page{overflow:visible}
+/* the white sticky th must follow the box's rounded top corners */
+/* separate borders so the th corner radii apply (rows only use border-bottom, so the look is unchanged) */
+.table-wrap-page .table{border-collapse:separate;border-spacing:0}
+.table-wrap-page th:first-child{border-top-left-radius:calc(var(--r-ctl) - var(--bw))}
+.table-wrap-page th:last-child{border-top-right-radius:calc(var(--r-ctl) - var(--bw))}
+.table{width:100%;border-collapse:collapse;font-size:var(--fs-xs)}
+.table th{position:sticky;top:0;z-index:var(--z-sticky);background:var(--white);text-align:left;padding:var(--s2);border-bottom:var(--bw) solid var(--ink);white-space:nowrap}
+.table-page th{top:var(--h-topbar)}
+.table td{padding:var(--s2);border-bottom:var(--bw-hair) dashed var(--ash);vertical-align:top}
+.table tr:last-child td{border-bottom:0}
+.table .td-num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.table .td-time{white-space:nowrap;color:var(--steel);font-variant-numeric:tabular-nums}
+.table .td-sticky{position:sticky;left:0;z-index:var(--z-cell);background:var(--white)}
+/* the sticky corner header (TIME) sits over the other sticky headers but under the top bar, so it can't cover the bar's rule (VFIX activity-swing-05) */
+.table th.td-sticky{z-index:var(--z-corner)}
+.tr-click{cursor:pointer}
+/* the row ring is drawn on the cells (inset), so a sticky TIME cell can't paint over it and it stays inside the table border (VFIX activity-swing-04) */
+.tr-click:focus-visible{outline:0}
+.tr-click:focus-visible td{box-shadow:inset 0 var(--bw) var(--ink),inset 0 calc(var(--bw) * -1) var(--ink)}
+.tr-click:focus-visible td:first-child{box-shadow:inset var(--bw) var(--bw) var(--ink),inset 0 calc(var(--bw) * -1) var(--ink)}
+.tr-click:focus-visible td:last-child{box-shadow:inset calc(var(--bw) * -1) var(--bw) var(--ink),inset 0 calc(var(--bw) * -1) var(--ink)}
+/* pills sit on the text baseline and don't make a row taller than its text rows (VFIX activity-swing-16) */
+.table td .tag{vertical-align:baseline;margin-block:calc(var(--s0) * -1)}
+.tr-click[aria-expanded=true] td{border-bottom:0}
+.tr-quiet td{color:var(--steel);font-weight:var(--fw)}
+.tr-detail td{background:var(--paper);padding:var(--s2) var(--s3)}
+.table-empty{text-align:center;color:var(--steel);padding:var(--s5) var(--s3)}
+
+/* ---------- disclosure ---------- */
+.more{border:var(--bw-fine) solid var(--ink);border-radius:var(--r-ctl);background:var(--white)}
+.more>summary,.help>summary{list-style:none;cursor:pointer;border-radius:var(--r-s)}
+.more>summary::-webkit-details-marker,.help>summary::-webkit-details-marker{display:none}
+.more>summary{padding:var(--s2) var(--s3);font-size:var(--fs-xs);font-weight:var(--fw-b);text-transform:uppercase;letter-spacing:var(--ls-label);display:flex;align-items:center;gap:var(--s2)}
+.more>summary::after{content:"";width:var(--icon-xs);height:var(--icon-xs);margin-left:auto;background:var(--chev) no-repeat center/contain;transition:transform var(--dur) var(--ease)}
+.more[open]>summary::after{transform:rotate(var(--rot-flip))}
+.more-plus>summary::after{content:"+";width:auto;height:auto;background:none}
+.more-plus[open]>summary::after{content:"−";transform:none}
+/* borderless parts get an inset ring; bordered parts (.brand, .icon-link, like .btn) get an outside ring so it never sits on their own ink border (round 2, R2) */
+.more>summary:focus-visible,.help>summary:focus-visible{outline:var(--bw) solid var(--ink);outline-offset:calc(var(--bw) * -1)}
+/* the row head has no padding: an inset ring cut into "ITI" / "78 qty"; it goes outside, into the item's 12 px padding (VFIX header-dashboard-5) */
+.item-head:focus-visible{outline:var(--bw) solid var(--ink);outline-offset:var(--s0)}
+.brand:focus-visible,.icon-link:focus-visible{outline:var(--bw) solid var(--ink);outline-offset:var(--s0)}
+.more-body{padding:0 var(--s3) var(--s3);display:flex;flex-direction:column;gap:var(--s3)}
+.help{font-size:var(--fs-xs)}
+.help>summary{display:inline-flex;align-items:center;gap:var(--s1);font-weight:var(--fw-b);color:var(--ink)}
+.help>summary::before{content:"?";display:inline-grid;place-items:center;width:var(--icon-s);height:var(--icon-s);border:var(--bw-fine) solid var(--ink);border-radius:var(--r-round);font-size:var(--fs-2xs)}
+.help>p{max-width:var(--w-measure);margin-top:var(--s1);border:var(--bw-fine) solid var(--ink);border-radius:var(--r-ctl);background:var(--white);padding:var(--s2) var(--s3);color:var(--graphite);line-height:var(--lh)}
+
+/* ---------- empty, loading (use role=status) ---------- */
+.empty{border:var(--bw-fine) dashed var(--steel);border-radius:var(--r-ctl);padding:var(--s4);text-align:center;color:var(--graphite);background:var(--white)}
+.loading{padding:var(--s6);text-align:center;color:var(--steel)}
+.loading.is-bad{color:var(--red);font-weight:var(--fw-b)}
+.loading-sub{display:block;margin-top:var(--s1);font-size:var(--fs-s);font-weight:var(--fw);color:var(--graphite)}
+
+/* ---------- overlays: .scrim is mounted OUTSIDE .app and is its own "ui" container ---------- */
+.scrim{position:fixed;inset:0;z-index:var(--z-modal);container:ui/inline-size;display:flex;align-items:center;justify-content:center;padding:var(--s5) var(--s3);overflow:auto;background:var(--scrim);animation:fade var(--dur-m) var(--ease)}
+.scrim-sheet{align-items:flex-start;padding-left:var(--s5);padding-right:var(--s5)}
+.scrim-confirm{z-index:var(--z-confirm)}
+.dialog{border-radius:var(--r-card);padding:var(--s4);max-width:var(--w-dialog);width:100%;max-height:100%;overflow:auto;display:flex;flex-direction:column;gap:var(--s3);animation:enter var(--dur-l) var(--ease)}
+.dialog-bad{border-color:var(--red-fill)}
+.dialog-bad .dialog-q{color:var(--red)}
+.dialog-q{font-size:var(--fs-xl);font-weight:var(--fw-b);line-height:var(--lh-s)}
+/* details opened by the dialog's Show more link */
+.dialog-more{font-size:var(--fs-s);color:var(--graphite);line-height:var(--lh)}
+.dialog-more .strong{color:var(--ink)}
+.modal{border-radius:var(--r-sheet);max-width:var(--w-modal);width:100%;max-height:100%;display:flex;flex-direction:column;overflow:hidden;animation:enter var(--dur-l) var(--ease)}
+.modal-head{display:flex;align-items:center;gap:var(--s2);padding:var(--s3) var(--s4);flex-wrap:wrap}
+/* a live slot in the head (the app re-renders the kill switch into it): its button is laid out as a direct child */
+.modal-head-slot{display:contents}
+.modal-tabs{padding:0 var(--s4) var(--s2)}
+/* the scrolling body keeps its right gutter (owner bug: inputs met the scrollbar). A classic scrollbar gets its own
+   reserved lane (scrollbar-gutter, no jump when it appears). A macOS overlay scrollbar reserves nothing and its hovered
+   track is ~15 px, so the end padding is --s5 (24) instead of --s4: the extra 8 px is the overlay allowance, leaving the
+   3 px box shadows 5+ px of air under a hovered track. The left stays --s4 to line up with the head and tabs. */
+.modal-body{flex:1;min-height:0;overflow:auto;scrollbar-gutter:stable;padding:var(--s3) var(--s5) var(--s4) var(--s4);display:flex;flex-direction:column;gap:var(--s4)}
+.modal-foot{position:sticky;bottom:0;display:flex;align-items:center;gap:var(--s3);padding:var(--s3) var(--s4);border-top:var(--bw) solid var(--ink);background:var(--paper);flex-wrap:wrap}
+.modal-foot-msg{flex:1;min-width:0;font-size:var(--fs-xs);color:var(--graphite)}
+.modal-foot-msg.is-bad{color:var(--red);font-weight:var(--fw-b)}
+.modal-foot-btns{display:flex;gap:var(--s2);margin-left:auto;flex-wrap:wrap}
+.group{display:flex;flex-direction:column;gap:var(--s3)}
+.group-head{display:flex;flex-direction:column;gap:var(--s1);padding-bottom:var(--s2);border-bottom:var(--bw-fine) dashed var(--ash)}
+
+/* ---------- comparison grid (options vs equity) ---------- */
+.compare{display:grid;grid-template-columns:minmax(var(--w-compare-l),1fr) minmax(0,var(--fr-compare)) minmax(0,var(--fr-compare));overflow:hidden}
+.compare>*{padding:var(--s3);border-bottom:var(--bw-hair) dashed var(--ash)}
+.compare-h{background:var(--paper);border-bottom:var(--bw) solid var(--ink)}
+.compare-h .small{display:block;font-weight:var(--fw);text-transform:none;letter-spacing:var(--ls-none);color:var(--graphite)}
+.compare-l{display:flex;flex-direction:column;gap:var(--s0);background:var(--paper)}
+.compare-cap{display:none;color:var(--graphite)}
+.compare-na{color:var(--graphite);background:var(--hatch)}
+
+/* ---------- steps rail and action bar (start of day) ---------- */
+.wizard{display:grid;grid-template-columns:var(--w-rail) minmax(0,1fr);gap:var(--s5);align-items:start}
+.steps-rail{position:sticky;top:calc(var(--h-topbar) + var(--s3))}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--s3)}
+.step{position:relative;display:flex;gap:var(--s3);align-items:flex-start;color:var(--steel);padding:var(--s2);border:var(--bw-fine) solid transparent;border-radius:var(--r-ctl)}
+.step+.step::before{content:"";position:absolute;left:calc(var(--s2) + var(--icon-m) / 2 - var(--bw) / 2);top:calc((var(--s3) + var(--s2)) * -1);height:calc(var(--s3) + var(--s2) * 2);border-left:var(--bw) solid var(--ash)}
+.step.is-done+.step::before{border-left-color:var(--ink)}
+.step .badge{width:var(--icon-m);height:var(--icon-m);border-width:var(--bw);border-color:var(--ink)}
+.step:not(.is-done):not(.is-cur):not(.is-bad) .badge{border-style:dashed;border-color:var(--steel);color:var(--steel)}
+.step.is-done,.step.is-cur,.step.is-bad{color:var(--ink)}
+.step.is-cur{background:var(--paper);border-color:var(--ash)}
+.step.is-cur .badge{box-shadow:var(--sh-s)}
+.step.is-done .badge,.step.is-bad .badge{font-size:0;color:var(--white)}
+.step.is-done .badge::before,.step.is-bad .badge::before{font-size:var(--fs-m);line-height:var(--lh-none)}
+.step.is-done .badge{background:var(--ink)}
+.step.is-done .badge::before{content:"✓"}
+.step.is-bad .badge{border-color:var(--red-fill);background:var(--red-fill)}
+.step.is-bad .badge::before{content:"!"}
+.step.is-bad .step-sub{color:var(--red)}
+.step-title{display:block;font-weight:var(--fw-b);font-size:var(--fs-m)}
+.step-sub{display:block;font-size:var(--fs-xs)}
+.actionbar{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);flex-wrap:wrap;padding-top:var(--s4);border-top:var(--bw-fine) dashed var(--ash)}
+
+/* ---------- check groups ---------- */
+.checks{display:flex;flex-direction:column;overflow:hidden}
+.check-group{padding:var(--s3);border-bottom:var(--bw-hair) dashed var(--ash);display:flex;flex-direction:column;gap:var(--s2)}
+.check-group:last-child{border-bottom:0}
+.check-group.is-bad{background:var(--paper);box-shadow:inset var(--bw) 0 0 var(--red-fill)}
+.check-head{display:grid;grid-template-columns:var(--w-label) minmax(0,1fr) auto;align-items:baseline;gap:var(--s3)}
+.check-actions{display:flex;gap:var(--s2);flex-wrap:wrap;justify-content:flex-end}
+.check-note{font-size:var(--fs-xs);color:var(--graphite);padding-left:calc(var(--w-label) + var(--s3))}
+.check{display:flex;justify-content:space-between;gap:var(--s3);font-size:var(--fs-xs);padding:var(--s1) 0;border-bottom:var(--bw-hair) dashed var(--mist)}
+.check:last-child{border-bottom:0}
+
+/* ---------- chart, decision rounds ---------- */
+.chart{height:var(--h-chart);display:block;width:100%;fill:none}
+.panel>.chart{border:0}
+.chart-line,.chart-bench{fill:none;vector-effect:non-scaling-stroke}
+.chart-line{stroke:var(--ink);stroke-width:var(--stroke)}
+.chart-bench{stroke:var(--graphite);stroke-width:var(--stroke-fine);stroke-dasharray:var(--dash)}
+.idea{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s3);padding:var(--s2);border-radius:var(--r-s);font-size:var(--fs-xs)}
+.idea-sub{flex-basis:100%;font-weight:var(--fw);color:var(--graphite)}
+.idea.is-picked{border:var(--bw-fine) solid var(--ink);background:var(--paper);font-weight:var(--fw-b)}
+
+/* ---------- motion ---------- */
+.view-enter{animation:enter var(--dur-l) var(--ease)}
+.panel-enter-l{animation:slide-l var(--dur-m) var(--ease)}
+.panel-enter-r{animation:slide-r var(--dur-m) var(--ease)}
+@keyframes hatch{to{background-position:var(--hatch-step) 0}}
+@keyframes arrive{from{opacity:0;transform:translateY(var(--arrive-y))}}
+@keyframes enter{from{opacity:0;transform:translate(var(--enter-x),var(--enter-y)) scale(var(--enter-scale))}}
+@keyframes pop{from{transform:scale(var(--pop-scale))}}
+@keyframes fade{from{opacity:0}}
+@keyframes sheet{from{opacity:0;transform:translateY(var(--sheet-y))}}
+@keyframes slide-l{from{opacity:0;transform:translateX(calc(var(--slide-x) * -1))}}
+@keyframes slide-r{from{opacity:0;transform:translateX(var(--slide-x))}}
+@keyframes seg-fade{from{-webkit-mask-position:var(--fade-on);mask-position:var(--fade-on)}to{-webkit-mask-position:var(--fade-off);mask-position:var(--fade-off)}}
+@keyframes ring{from{opacity:1;transform:scale(var(--ring-from))}to{opacity:0;transform:scale(var(--ring-to))}}
+
+/* ---------- utilities ---------- */
+.u-sr{position:absolute;width:var(--bw-hair);height:var(--bw-hair);margin:calc(var(--bw-hair) * -1);padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(var(--clip-half));white-space:nowrap}
+.u-grow{flex:1;min-width:0}
+.u-nowrap{white-space:nowrap}
+.u-right{text-align:right;justify-content:flex-end}
+.u-center{text-align:center;justify-content:center}
+.u-show-phone,.u-show-phone-flex,.u-show-tablet{display:none}
+
+/* ---------- hover only where a real pointer hovers (Q22) ---------- */
+@media (hover:hover){
+  .btn:not(:disabled):not([aria-busy=true]):not(.btn-link):not(.btn-ghost):hover{transform:translate(var(--lift),var(--lift))}
+  .btn-ghost:not(:disabled):not([aria-busy=true]):hover{border-color:var(--ink)}
+  .chip:not(:disabled):hover{border-color:var(--ink)}
+  .tr-click:hover td{background:var(--paper)}
+}
+
+/* ---------- focus (Q5, Q6) ---------- */
+.btn:focus-visible,.chip:focus-visible{outline:var(--bw) solid var(--ink);outline-offset:var(--s0)}
+.callout-dark :focus-visible,.tile-dark :focus-visible{outline-color:var(--white)}
+
+/* ---------- tablet and phone (container "ui" ≤ 900) ---------- */
+@container ui (max-width:900px){
+  .grid-dash{display:flex;flex-direction:column;align-items:stretch}
+  .grid-dash-main{display:contents}
+  .o-1{order:1}
+  .o-2{order:2}
+  .o-3{order:3}
+  .o-4{order:4}
+  .cols-2{grid-template-columns:1fr}
+  .wizard{grid-template-columns:var(--w-rail-s) minmax(0,1fr);gap:var(--s4)}
+  .fields-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sticky-col{position:static;max-height:none}
+  /* 621-900: the top bar has two rows (nav on its own row) and still sticks; the live page measures it (bot --toph) */
+  .steps-rail{top:calc(var(--h-topbar-2) + var(--s3))}
+  .table-page th{top:var(--h-topbar-2)}
+  .table .td-sticky{position:static}
+  .u-hide-tablet{display:none}
+  .u-show-tablet{display:revert}
+  .topbar-c{order:3;flex-basis:100%}
+  .topbar-c .seg-nav{width:100%}
+  .seg-nav .seg-opt{flex:1}
+  .page,.page-narrow,.page-form,.table{font-size:var(--fs-m)}
+  .tag,.key{font-size:var(--fs-xs);height:auto;min-height:var(--h-tag)}
+  /* every clickable class reaches 44px (Q2, Q4) */
+  .btn,.chip,.seg-opt,.select,.input,.item-head,.switch,.brand,.more>summary,.help>summary,.hint .btn-link{min-height:var(--tap)}
+  .btn-sm,.btn-icon,.item-act{min-height:var(--tap);min-width:var(--tap)}
+  /* a short tab label ("Day" with "& alerts" hidden) must not shrink below 44 px; tab strips scroll (.seg-scroll) instead of squeezing */
+  .seg-opt{min-width:var(--tap)}
+  .input-clear,.icon-link{width:var(--tap);height:var(--tap)}
+  .input-clear{margin-right:calc(var(--s2) * -1)}
+  .switch{align-items:center}
+  /* a switch with a description lines its track up with the bold title, as on desktop (VFIX settings-phone-switch-vcenter) */
+  .switch:has(.switch-sub){align-items:flex-start}
+  .tr-click td{height:var(--tap);vertical-align:middle}
+  .hint .btn-link{display:inline-flex;align-items:center}
+  .modal{position:absolute;inset:0;max-width:none;max-height:none;border:0;border-radius:0;box-shadow:var(--sh-none);animation:sheet var(--dur-arrive) var(--ease)}
+}
+
+/* ---------- phone (container "ui" ≤ 620) ---------- */
+@container ui (max-width:620px){
+  .page,.page-narrow,.page-form{padding:var(--s3) var(--s3) var(--s5)}
+  .topbar{position:static}
+  .topbar-in{padding:var(--s2) var(--s3)}
+  .topbar-r{gap:var(--s1)}
+  /* tight (brand hidden): no gap before the now-empty profile slot, so the pill sits on the page gutter and
+     LIVE + Log out + Kill switch + gear fit one row at 390 (see the column-gap rule below). Phone only: at 621-900 the icon links are still in that slot (DS-fix-livepill r2) */
+  .topbar.is-tight .topbar-l{gap:0}
+  /* Log out keeps 8 px of air before the boxed Kill switch (DS-father-halflink m6); the tight row pays for it with a 4 px
+     smaller pill-to-actions gap, so LIVE + Log out + Kill switch + gear still fit one row at 390 (140+8+215 = 363 <= 366) */
+  .topbar-r .btn-link{margin-right:var(--s1)}
+  .topbar.is-tight .topbar-in{column-gap:var(--s2)}
+  .table-page th{top:0}
+  .fields,.fields-3,.grid-2,.kv,.compare,.check-head{grid-template-columns:1fr}
+  /* minmax(0,…): the plan card's table must not widen the column (start-of-day step 2 scrolled sideways 28 px at 360) */
+  .wizard{grid-template-columns:minmax(0,1fr)}
+  .steps-rail{position:static}
+  /* the index table (Index · Pre-open · Change · Expiry today) fits 360 without its own sideways scroll */
+  .wizard .card{padding:var(--s3)}
+  .wizard .table th,.wizard .table td{padding-left:var(--s1);padding-right:var(--s1)}
+  .table-wrap-page{overflow-x:auto}
+  /* page tables meant to scroll sideways ([tabindex=0]) keep their first column (the share) in view, with a hairline where the rest slides under; the corner header stays over the other headers (VFIX activity-swing-09) */
+  .table-wrap-page[tabindex="0"] tr:not(.tr-detail)>td:first-child:not([colspan]){position:sticky;left:0;z-index:var(--z-cell);background:var(--white);border-right:var(--bw-hair) solid var(--ash)}
+  .table-wrap-page[tabindex="0"] th:first-child{position:sticky;left:0;z-index:var(--z-corner);border-right:var(--bw-hair) solid var(--ash)}
+  /* tappable rows: the chevron stays beside the status pill; cells give up 4 px a side so TIME + WHAT + STATUS fit 362 (VFIX activity-swing-06/07) */
+  .table-page .tr-click>td:last-child{white-space:nowrap}
+  .table-page th,.table-page tr:not(.tr-detail)>td:not([colspan]){padding-left:var(--s1);padding-right:var(--s1)}
+  .kv dd{margin-bottom:var(--s2)}
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-num{font-size:var(--fs-4xl)}
+  .title-xl{font-size:var(--fs-3xl)}
+  .u-hide-phone{display:none}
+  .u-show-phone{display:revert}
+  .u-show-phone-flex{display:flex}
+  .compare-cap{display:block}
+  .input input,.select,.textarea{font-size:var(--fs-xl)}
+  .seg-opt{white-space:normal;text-align:center;padding:var(--s1) var(--s2)}
+  /* 8 px sides (CRAMPED control minimum); a strip that does not fit scrolls, the app keeps the selected tab in view (VFIX father-tabpad M1); tabs that fit share the width like the main nav (VFIX activity-swing-08) */
+  .seg-scroll .seg-opt{flex:1 0 auto;white-space:nowrap;letter-spacing:var(--ls-none);padding-left:var(--s2);padding-right:var(--s2)}
+  /* the right-edge fade shows only while tabs are really hidden: it is driven by the strip's own scroll (no overflow = no timeline = no fade) and slides off as the strip reaches its end */
+  .seg-scroll{-webkit-mask-image:linear-gradient(to left,transparent,var(--ink) var(--fade-w));mask-image:linear-gradient(to left,transparent,var(--ink) var(--fade-w));-webkit-mask-size:calc(100% + var(--fade-w)) 100%;mask-size:calc(100% + var(--fade-w)) 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:var(--fade-off);mask-position:var(--fade-off);animation:seg-fade linear both;animation-timeline:scroll(self inline)}
+  .item,.item-top{flex-wrap:wrap}
+  .item-act-wide{width:100%}
+  .input-row{flex-wrap:wrap}
+  .input-row .input{flex-basis:100%}
+  .input-row .btn{width:100%}
+  /* the step footer stacks: note, then full-width buttons, primary on top (VFIX start-of-day-15) */
+  .actionbar{flex-direction:column;align-items:stretch}
+  .btn-pair{flex-direction:column-reverse;align-items:stretch}
+  .btn-pair .btn{width:100%}
+  .btn-pair-even{grid-template-columns:1fr}
+  .btn-pair-even .btn-pri,.btn-pair-even .btn-danger{order:-1}
+  .callout{flex-wrap:wrap}
+  .callout-actions{width:100%}
+  .callout-actions .btn{flex:1}
+  .check-actions{display:grid;grid-template-columns:1fr 1fr}
+  .check-actions .btn{width:100%}
+  .check-actions .btn:only-child{grid-column:1/-1}
+  .check{flex-direction:column;gap:var(--s0)}
+  .check-note{padding-left:0}
+  .steps{flex-direction:row}
+  .step{flex:1;flex-direction:column;align-items:center;text-align:center;padding:0 0 var(--s2);border:0;border-bottom:var(--bw-fine) dashed var(--ash);border-radius:0;background:transparent}
+  .step.is-cur{background:transparent}
+  .step.is-done,.step.is-cur{border-bottom:var(--bw) solid var(--ink)}
+  /* the step that needs action reads as reached, not later (VFIX start-of-day-6) */
+  .step.is-bad{border-bottom:var(--bw) solid var(--red)}
+  .step+.step::before,.step-sub{display:none}
+  .step .badge{width:var(--badge-s);height:var(--badge-s)}
+  /* Settings head, every state the same 2 rows: title + Close on row 1 (Close pinned top-right), mode pill + kill switch /
+     restart on row 2 (pill first, so the switch sits away from Close; row 2 runs the full width so the button never spills
+     into Close's column; 8 px between the rows, the same air as Log out → Kill switch). No wrapping, no row hopping (DS-fix-openitems m4) */
+  .modal-head{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;grid-template-areas:"title title title close" "mode act act act";align-items:center;gap:var(--s2);padding:var(--s2) var(--s4)}
+  .modal-head .title-l{grid-area:title}
+  .modal-head .mode{grid-area:mode;justify-self:start}
+  .modal-head .btn{grid-area:act;justify-self:start}
+  .modal-head .btn-ghost{grid-area:close}
+  /* phones: overlay scrollbars are ~3 px, inset and auto-hiding; 8 px of width matters at 360 */
+  .modal-body{padding-right:var(--s4)}
+  .modal-foot{flex-direction:column;align-items:stretch}
+  .modal-foot-btns{display:grid;grid-template-columns:1fr 1fr;margin-left:0}
+  .modal-foot-btns .btn-pri,.modal-foot-btns .btn:only-child{grid-column:1/-1}
+  .card-flat-phone{box-shadow:var(--sh-none);border-radius:var(--r-ctl)}
+}
+
+/* ---------- Windows High Contrast (M33): system colours are legal only in this block ---------- */
+@media (forced-colors:active){
+  .btn,.chip,.seg,.seg-opt,.input,.select,.textarea,.switch-track,.item,.card,.tile,.callout,.panel,.table-wrap,.badge,.tag,.dialog,.modal{border-color:CanvasText}
+  .chip[aria-pressed=true],.btn[aria-pressed=true],.seg-opt[aria-selected=true],.seg-opt[aria-current=page],.seg-opt:has(input:checked),.switch input:checked+.switch-track,.switch[aria-checked=true] .switch-track{forced-color-adjust:none;background:Highlight;color:HighlightText}
+  .bar-fill,.dot,.key::before,.switch-track::after{forced-color-adjust:none;background:CanvasText}
+  .btn:disabled,.chip:disabled,.select:disabled,.textarea:disabled,.input:has(input:disabled){border-style:dashed;color:GrayText}
+}
+
+/* ---------- reduced motion wins: the ONE place !important is allowed (Q10) ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .btn:hover,.btn:active{transform:none!important}
+}
+
+[hidden],body[data-state="done"] #clean{display:none!important}
+#drop{border:2px dashed currentColor;padding:1rem}#drop.over{outline:3px solid currentColor}
+#files{max-width:100%;font:inherit}#files::file-selector-button{font:inherit;font-weight:bold;padding:.65rem;border:2px solid;border-radius:10px;background:white;cursor:pointer}
+#queue,#results{list-style:none;margin:0;padding:0}#queue:empty{display:none}#queue li{display:flex;align-items:center;gap:.75rem;border-top:1px solid;padding:.5rem 0}.fileinfo{min-width:0;flex:1}.filename,.filesize{display:block;overflow-wrap:anywhere}.fileicon,.filesize{font-size:.75rem}.remove{min-width:44px;min-height:44px}.error{color:#962722}.ok{color:#166337}#status,#results li{overflow-wrap:anywhere}summary{font-weight:bold;cursor:pointer}progress{width:100%}</style></head><body data-state="ready"><div class="app">
+<header class="topbar"><div class="topbar-in"><span class="brand"><img class="brand-logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAQK0lEQVR4AQEgEN/vAAAAAAAAAAAAAAAAABdsUyAXbFOPF2xTzxdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xTzxdsU48XbFMgAAAAAAAAAAAAAAAAAAAAAAAAAAAAF2xTYBdsU+8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPvF2xTYAAAAAAAAAAAAAAAAAAXbFNgF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU2AAAAAAABdsUyAXbFPvF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU+8XbFMgABdsU48XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFOPABdsU88XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/JnVd/+Ls5f/i7OX/JnVd/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPPABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8mdV3/4uzl/+Ls5f8mdV3/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/yZ1Xf/i7OX/4uzl/yZ1Xf8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/yZ1Xf/i7OX/4uzl/yZ1Xf9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8mdV3/4uzl/+Ls5f8mdV3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/1GRff///vr///76/1GRff9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8mdV3/4uzl/+Ls5f8mdV3/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/yZ1Xf/i7OX/4uzl/yZ1Xf9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/1GRff///vr///76/1GRff8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/9RkX3///76///++v9RkX3/UZF9///++v///vr/UZF9/yZ1Xf/i7OX/4uzl/yZ1Xf8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8mdV3/4uzl/+Ls5f8mdV3/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/UZF9///++v///vr/UZF9/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/ABdsU88XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/JnVd/+Ls5f/i7OX/JnVd/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPPABdsU48XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFOPABdsUyAXbFPvF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU+8XbFMgAAAAAAAXbFNgF2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU2AAAAAAAAAAAAAAAAAAF2xTYBdsU+8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFPvF2xTYAAAAAAAAAAAAAAAAAAAAAAAAAAAABdsUyAXbFOPF2xTzxdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xT/xdsU/8XbFP/F2xTzxdsU48XbFMgAAAAAAAAAAAAAAAAhAtpXddG2sMAAAAASUVORK5CYII=" width="35" height="35" alt="" aria-hidden="true"> BareMP3</span></div></header>
+<main class="page page-narrow stack-l">
+<div class="stack-s"><h1 class="title-l">MP3 metadata cleaner</h1><p class="lead">Remove embedded tags and artwork on your device. Download the cleaned files together with their original names.</p></div>
+<section class="card stack" aria-label="Choose files">
+<div id="drop" class="stack-s"><h2 class="title-m">Add your files</h2><p>Drop MP3s or ZIP archives here, or choose them below.</p>
+<label class="field-label" for="files">MP3 or ZIP files</label><input id="files" type="file" multiple accept=".mp3,.zip" aria-describedby="limits">
+<p class="hint" id="limits">Up to 200 MP3s and 250 MB per batch.</p></div>
+<div class="spread"><h3 class="label">Selected files</h3><span id="count">0 files</span></div>
+<p id="empty" class="hint">No files selected.</p><ul id="queue"></ul>
+<div class="cluster"><button class="btn btn-pri" id="clean" disabled>Clean &amp; build ZIP</button><a class="btn btn-pri" id="download" hidden>Download ZIP</a><button class="btn btn-link" id="reset" disabled>Clear all</button></div>
+<p id="status" role="status" aria-live="polite">Choose files to begin.</p>
+<div class="stack-s" id="statusbox" hidden><progress id="progress" aria-label="Cleaning progress" value="0" max="1" hidden></progress><h3 class="label" id="resultshead" hidden>File results</h3><ul id="results"></ul></div>
+</section><details class="card stack-s"><summary>What gets removed — and what stays?</summary><p>Supported ID3v1/v2, APEv1/v2 and Lyrics3 tags, artwork, and Xing/Info/VBRI information frames at the start of audio sections are removed. Each output is checked for complete audio frames; archive entries are checked for size and checksum integrity. Removing that information frame can affect gapless playback, seeking or duration estimates.</p><p>Audio content, filenames, spoken information, watermarks and identifiers hidden within audio frames remain. This does not guarantee anonymity or removal of every possible hidden identifier.</p><p>Browser uploads do not carry your original macOS download-source attributes. Your browser or macOS may add new download attributes to the ZIP or extracted files; this page cannot clear filesystem attributes.</p><p>New ZIP entries use a fixed date and contain no comments, extra fields or macOS sidecar files. Duplicate output paths stop the batch rather than overwrite a file. Unsupported or structurally invalid MP3s are excluded, with a reason shown in the results.</p><p>Batch limits: 200 MP3s, 250 MB input, 500 MB expanded audio. ZIPs inside ZIPs are not processed. Encrypted, multi-volume and ZIP64 archives are unsupported.</p></details></main></div><!-- fflate 0.8.2 license:
 MIT License
 
 Copyright (c) 2023 Arjun Barrett
@@ -119,8 +864,9 @@ function line(parent,label,cls=''){const li=document.createElement('li');li.text
 function invalidate(){if(url)URL.revokeObjectURL(url);url=null;$('download').hidden=true;$('results').replaceChildren()}
 function size(n){return n<1024*1024?(n/1024).toFixed(1)+' KB':(n/1024/1024).toFixed(2)+' MB'}
 function renderQueue(){
+ $('reset').disabled=busy||!selected.length;
  $('queue').replaceChildren();$('count').textContent=selected.length+' file'+(selected.length===1?'':'s')+' · '+size(selected.reduce((n,f)=>n+f.size,0));$('empty').hidden=!!selected.length;
- selected.forEach((f,i)=>{const li=document.createElement('li');const icon=document.createElement('span');icon.className='fileicon';icon.textContent=/\.zip$/i.test(f.name)?'ZIP':'MP3';const info=document.createElement('div');info.className='fileinfo';const name=document.createElement('span');name.className='filename';name.textContent=f.name;name.title=f.name;const detail=document.createElement('span');detail.className='filesize';detail.textContent=size(f.size)+(/\.zip$/i.test(f.name)?' · Archive':' · Audio');info.append(name,detail);const remove=document.createElement('button');remove.className='remove';remove.textContent='×';remove.setAttribute('aria-label','Remove '+f.name);remove.disabled=busy;remove.onclick=()=>{if(busy)return;selected.splice(i,1);invalidate();renderQueue();$('clean').disabled=!selected.length;$('status').textContent=selected.length?'Ready when you are.':'Add files to get started.';document.body.dataset.state='ready'};li.append(icon,info,remove);$('queue').append(li)});
+ selected.forEach((f,i)=>{const li=document.createElement('li');const icon=document.createElement('span');icon.className='fileicon';icon.textContent=/\.zip$/i.test(f.name)?'ZIP':'MP3';const info=document.createElement('div');info.className='fileinfo';const name=document.createElement('span');name.className='filename';name.textContent=f.name;name.title=f.name;const detail=document.createElement('span');detail.className='filesize';detail.textContent=size(f.size)+(/\.zip$/i.test(f.name)?' · Archive':' · Audio');info.append(name,detail);const remove=document.createElement('button');remove.className='btn btn-ghost remove';remove.textContent='×';remove.setAttribute('aria-label','Remove '+f.name);remove.disabled=busy;remove.onclick=()=>{if(busy)return;selected.splice(i,1);invalidate();renderQueue();$('clean').disabled=!selected.length;$('status').textContent=selected.length?'Ready when you are.':'Add files to get started.';document.body.dataset.state='ready'};li.append(icon,info,remove);$('queue').append(li)});
 }
 function add(files){if(busy||!files.length)return;invalidate();document.body.dataset.state='ready';$('status').className='';$('statusbox').hidden=true;$('progress').hidden=true;let rejected=[];let duplicates=0;
  for(const f of files){if(!/\.(mp3|zip)$/i.test(f.name)){rejected.push(f.name);continue}if(selected.some(x=>x.name===f.name&&x.size===f.size&&x.lastModified===f.lastModified)){duplicates++;continue}selected.push(f)}renderQueue();$('clean').disabled=!selected.length;$('status').textContent=rejected.length?'Unsupported files skipped: '+rejected.join(', '):duplicates?duplicates+' already selected file(s) skipped.':selected.length+' file(s) ready to clean.';if(rejected.length)$('status').className='error';$('files').value=''}
